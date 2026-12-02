@@ -446,9 +446,11 @@ html:not(.js) .rv .hero-inner > *:nth-child(4) { animation-delay: .45s; }
 }
 
 /* Logo */
-.rv .badge.logo-badge { background: #fff; width: 190px; padding: 18px 20px 14px; color: var(--accent); box-shadow: 0 1px 0 var(--line-light); }
+.rv .badge.logo-badge { background: none; width: 190px; padding: 18px 20px 14px; color: #fff; box-shadow: none; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .35)); }
 .rv .badge.logo-badge svg { display: block; width: 100%; height: auto; }
-.rv .badge.logo-badge small { color: var(--ink-soft); margin-top: 8px; }
+.rv .badge.logo-badge small { color: rgba(255, 255, 255, .85); margin-top: 8px; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge { color: var(--accent); filter: none; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge small { color: var(--ink-soft); }
 .rv .mono-small.logo-small { width: 92px; color: var(--accent); }
 .rv .mono-small.logo-small svg { display: block; width: 100%; height: auto; }
 .rv .foot-logo { display: block; width: 180px; margin: 0 auto 24px; color: var(--on-dark); }
@@ -543,9 +545,11 @@ html:not(.js) .rv .hero-inner > *:nth-child(4) { animation-delay: .45s; }
    ========================================================== */
 
 /* Logo u headeru */
-.rv .badge.logo-badge { background: #fff; width: 190px; padding: 18px 20px 14px; color: var(--accent); box-shadow: 0 1px 0 var(--line-light); }
+.rv .badge.logo-badge { background: none; width: 190px; padding: 18px 20px 14px; color: #fff; box-shadow: none; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .35)); }
 .rv .badge.logo-badge svg { display: block; width: 100%; height: auto; }
-.rv .badge.logo-badge small { color: var(--ink-soft); margin-top: 8px; }
+.rv .badge.logo-badge small { color: rgba(255, 255, 255, .85); margin-top: 8px; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge { color: var(--accent); filter: none; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge small { color: var(--ink-soft); }
 .rv .mono-small.logo-small { width: 92px; color: var(--accent); }
 .rv .mono-small.logo-small svg { display: block; width: 100%; height: auto; }
 .rv .foot-logo { display: block; width: 180px; margin: 0 auto 24px; color: var(--on-dark); }
@@ -1279,7 +1283,7 @@ html.enter-lock, html.enter-lock body { overflow: hidden; }
     <div class="teaser-inner">
       <p class="label" data-reveal="">Accommodation next to the school</p>
       <h2 data-split="">Breakfast, then straight to your lesson.</h2>
-      <p data-reveal="">Rajska vrata is one of the school's meeting points. The kids step out in front of the house, and you stay for a coffee by the fire.</p>
+      <p data-reveal="">Rajska vrata is one of the places where the school meets its students. The kids step out in front of the house, and you stay for a coffee by the fire.</p>
       <div data-reveal=""><a class="btn" href="smjestaj.html">See accommodation</a></div>
     </div>
   </section>

@@ -446,9 +446,11 @@ html:not(.js) .rv .hero-inner > *:nth-child(4) { animation-delay: .45s; }
 }
 
 /* Logo */
-.rv .badge.logo-badge { background: #fff; width: 190px; padding: 18px 20px 14px; color: var(--accent); box-shadow: 0 1px 0 var(--line-light); }
+.rv .badge.logo-badge { background: none; width: 190px; padding: 18px 20px 14px; color: #fff; box-shadow: none; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .35)); }
 .rv .badge.logo-badge svg { display: block; width: 100%; height: auto; }
-.rv .badge.logo-badge small { color: var(--ink-soft); margin-top: 8px; }
+.rv .badge.logo-badge small { color: rgba(255, 255, 255, .85); margin-top: 8px; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge { color: var(--accent); filter: none; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge small { color: var(--ink-soft); }
 .rv .mono-small.logo-small { width: 92px; color: var(--accent); }
 .rv .mono-small.logo-small svg { display: block; width: 100%; height: auto; }
 .rv .foot-logo { display: block; width: 180px; margin: 0 auto 24px; color: var(--on-dark); }
@@ -543,9 +545,11 @@ html:not(.js) .rv .hero-inner > *:nth-child(4) { animation-delay: .45s; }
    ========================================================== */
 
 /* Logo u headeru */
-.rv .badge.logo-badge { background: #fff; width: 190px; padding: 18px 20px 14px; color: var(--accent); box-shadow: 0 1px 0 var(--line-light); }
+.rv .badge.logo-badge { background: none; width: 190px; padding: 18px 20px 14px; color: #fff; box-shadow: none; filter: drop-shadow(0 2px 10px rgba(0, 0, 0, .35)); }
 .rv .badge.logo-badge svg { display: block; width: 100%; height: auto; }
-.rv .badge.logo-badge small { color: var(--ink-soft); margin-top: 8px; }
+.rv .badge.logo-badge small { color: rgba(255, 255, 255, .85); margin-top: 8px; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge { color: var(--accent); filter: none; }
+.rv .hdr:has(.menu[open]) .badge.logo-badge small { color: var(--ink-soft); }
 .rv .mono-small.logo-small { width: 92px; color: var(--accent); }
 .rv .mono-small.logo-small svg { display: block; width: 100%; height: auto; }
 .rv .foot-logo { display: block; width: 180px; margin: 0 auto 24px; color: var(--on-dark); }
@@ -1279,7 +1283,7 @@ html.enter-lock, html.enter-lock body { overflow: hidden; }
     <div class="teaser-inner">
       <p class="label" data-reveal="">Smještaj uz školu</p>
       <h2 data-split="">Doručak, pa pravo na čas.</h2>
-      <p data-reveal="">Rajska vrata su jedno od mjesta okupljanja škole. Djeca izađu ispred kuće, a ti ostaješ na kafi uz vatru.</p>
+      <p data-reveal="">Rajska vrata su jedno od mjesta gdje škola okuplja polaznike. Djeca izađu ispred kuće, a ti ostaješ na kafi uz vatru.</p>
       <div data-reveal=""><a class="btn" href="smjestaj.html">Pogledaj smještaj</a></div>
     </div>
   </section>
@@ -1298,7 +1302,7 @@ html.enter-lock, html.enter-lock body { overflow: hidden; }
       <ul class="info" data-reveal="" style="--d:.15s">
         <li><b>Telefon</b><span><a href="tel:+38765488686">+387 65 488 686</a></span></li>
         <li><b>Mail</b><span><a href="mailto:info@snow-art.com">info@snow-art.com</a>, <a href="mailto:marko.rudic@gmail.com">marko.rudic@gmail.com</a></span></li>
-        <li><b>Okupljanje</b><span>Planinska kuća Rajska vrata, Aparthotel Horizont, Aparthotel Zlatni javor, Aparthotel Rajska, Hotel San</span></li>
+        <li><b>Polazna mjesta</b><span>Planinska kuća Rajska vrata, Aparthotel Horizont, Aparthotel Zlatni javor, Aparthotel Rajska, Hotel San</span></li>
         <li><b>Sajt</b><span><a href="https://snow-art.com/" target="_blank" rel="noopener">snow-art.com</a></span></li>
       </ul>
     </div>
